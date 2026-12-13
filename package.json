@@ -2,19 +2,20 @@
   "name": "dsh-codex-credit-hub",
   "displayName": "Codex Credit Hub",
   "description": "Displays live Codex rate limits and OpenAI / Codex API credit balances above the account avatar in DeepSeek Harness.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "type": "module",
   "main": "index.js",
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.2.2-rc.3 || ^0.3.0-rc.1"
   },
   "scripts": {
     "check": "node --check index.js && node --check openai-sync.inc.js && node --check client.js"
   },
   "dependencies": {},
   "peerDependencies": {
-    "@deepseek-ai/dsh-credentials": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/dsh-credentials": "^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1 || ^0.3.0-rc.1",
     "@deepseek-ai/schemastery": "^3.18.3"
   },
   "devDependencies": {
